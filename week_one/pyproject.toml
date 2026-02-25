@@ -1,0 +1,17 @@
+[project]
+name = "week-one"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Marcos Leite",email = "marcosveniciusdjmj2@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.14, <4.0"
+dependencies = [
+    "fastapi[standard] (>=0.133.1,<0.134.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
